@@ -1,0 +1,11 @@
+# Gizli anahtarlar (ASLA GitHub'a yüklemeyin!)
+.env
+*.key
+hf_token.txt
+
+# Python önbellek
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+outputs/*.csv
+outputs/*.json
