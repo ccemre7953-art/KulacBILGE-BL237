@@ -1,0 +1,122 @@
+[
+  {
+    "id": "Y01",
+    "mode": "plan",
+    "title": "Başlangıç Yüzücü - Serbest Stil Teknik (25m)",
+    "age_group": "8-11 Yaş",
+    "level": "Başlangıç",
+    "stroke": "Serbest",
+    "pool_length_m": 25,
+    "target_distance_m": 800,
+    "goal": "Teknik Gelişim",
+    "swimmer_note": "Suya alışığım ama nefes zamanlamasında acele ediyorum."
+  },
+  {
+    "id": "Y02",
+    "mode": "plan",
+    "title": "Orta Seviye Yüzücü - Sırtüstü Dayanıklılık (25m)",
+    "age_group": "12-15 Yaş",
+    "level": "Orta Seviye",
+    "stroke": "Sırtüstü",
+    "pool_length_m": 25,
+    "target_distance_m": 1600,
+    "goal": "Aerobik Dayanıklılık",
+    "swimmer_note": "Bayrak sonrası kulaç sayımını ve düz çizgide yüzmeyi geliştirmek istiyorum."
+  },
+  {
+    "id": "Y03",
+    "mode": "plan",
+    "title": "Yarışmacı Yüzücü - Kelebek Sürat ve Tempo (50m)",
+    "age_group": "15-18 Yaş",
+    "level": "İleri / Yarışmacı",
+    "stroke": "Kelebek",
+    "pool_length_m": 50,
+    "target_distance_m": 2400,
+    "goal": "Sürat ve Tempo",
+    "swimmer_note": "Bölge müsabakası öncesi son 10 gün, kısa palet mevcut."
+  },
+  {
+    "id": "Y04",
+    "mode": "plan",
+    "title": "Yetişkin Master Yüzücü - Serbest Aerobik (25m)",
+    "age_group": "25+ Yaş (Yetişkin)",
+    "level": "Master / Yetişkin",
+    "stroke": "Serbest",
+    "pool_length_m": 25,
+    "target_distance_m": 1500,
+    "goal": "Aerobik Dayanıklılık",
+    "swimmer_note": "Masa başı çalışıyorum, omuz esnetme ve rahat nefes önemli."
+  },
+  {
+    "id": "Y05",
+    "mode": "plan",
+    "title": "Yarışmacı Yüzücü - Karışık (IM) Yarış Hazırlık (50m)",
+    "age_group": "15-18 Yaş",
+    "level": "İleri / Yarışmacı",
+    "stroke": "Karışık (IM)",
+    "pool_length_m": 50,
+    "target_distance_m": 3000,
+    "goal": "Yarış Hazırlık",
+    "swimmer_note": "200m IM geçiş dönüşlerine (sırtüstü-kurbağalama) odaklanacağım."
+  },
+  {
+    "id": "Y06",
+    "mode": "plan",
+    "title": "Yorgunluk Sonrası Aktif Toparlanma Yüzüşü (25m)",
+    "age_group": "18-25 Yaş",
+    "level": "Orta Seviye",
+    "stroke": "Kurbağalama",
+    "pool_length_m": 25,
+    "target_distance_m": 1200,
+    "goal": "Aktif Toparlanma",
+    "swimmer_note": "Dün ağır yüzme seansı yaptım, bugün düşük yoğunlukta toparlanmak istiyorum."
+  },
+  {
+    "id": "Y07",
+    "mode": "fault",
+    "title": "Stil Sorunu: Serbestte Baş Kaldırma ve Kalça Batması",
+    "stroke": "Serbest",
+    "level": "Başlangıç",
+    "observed_issue": "Serbest stilde nefes alırken başımı çok yukarı kaldırıyorum ve her nefeste kalçam ile bacaklarım suya batıyor."
+  },
+  {
+    "id": "Y08",
+    "mode": "fault",
+    "title": "Stil Sorunu: Serbestte Kolun Orta Hattı Geçmesi",
+    "stroke": "Serbest",
+    "level": "Orta Seviye",
+    "observed_issue": "Elimi suya sokarken başımın önünden orta hattı geçip çapraz giriyorum ve gövdem havuzda sağa sola savruluyor."
+  },
+  {
+    "id": "Y09",
+    "mode": "fault",
+    "title": "Stil Sorunu: Kurbağalamada Kayma Fazı Eksikliği",
+    "stroke": "Kurbağalama",
+    "level": "Orta Seviye",
+    "observed_issue": "Kurbağalama yüzerken ayak vuruşunu kapatmadan hemen tekrar kol çekişine başlıyorum, kayma süresini hiç kullanmıyorum."
+  },
+  {
+    "id": "Y10",
+    "mode": "fault",
+    "title": "Stil Sorunu: Sırtüstünde Dizlerin Sudan Çıkması",
+    "stroke": "Sırtüstü",
+    "level": "Başlangıç",
+    "observed_issue": "Sırtüstü ayak vuruşunda dizlerimi çok bükerek bisiklet çevirir gibi vuruyorum ve dizlerim sürekli su yüzeyinin üstüne çıkıyor."
+  },
+  {
+    "id": "Y11",
+    "mode": "fault",
+    "title": "Stil Sorunu: Kelebekte Geç Nefes ve Bel Çökmesi",
+    "stroke": "Kelebek",
+    "level": "İleri / Yarışmacı",
+    "observed_issue": "Kelebek stilde nefes almak için kollar sudan çıkarken başımı çok geç kaldırıyorum, bu nedenle gövdem dikleşip hızım kesiliyor."
+  },
+  {
+    "id": "Y12",
+    "mode": "fault",
+    "title": "Stil Sorunu: Takla Dönüşte Duvara Yakın Kalma",
+    "stroke": "Serbest",
+    "level": "Orta Seviye",
+    "observed_issue": "Takla dönüş (flip turn) yaparken duvara fazla yaklaşıp taklayı geç başlatıyorum, ayaklarım bükülü ittiği için su altı çıkışım çok kısa kalıyor."
+  }
+]
